@@ -897,9 +897,11 @@ cat > "${WINETRICKS_WORKDIR}/cp_font_files.sh" <<_EOF_
     # Extract the file name and lower case it
     _W_file_name="\$(basename "\$_W_src_file" | tr "[:upper:]" "[:lower:]")"
 
-    # Remove any existing font files that might have the same name, but with different case characters
+    # Remove any existing font files that might have the same name, but with different case characters.
+    # Symbolic links are removed too, so that we replace the link and not copy into its target
+    # (e.g. Proton links prefix fonts to its own install, https://github.com/Winetricks/winetricks/issues/2545)
     # LANG=C to avoid locale issues (https://github.com/Winetricks/winetricks/issues/1892)
-    LANG=C find "${_W_dest_dir}" -maxdepth 1 -type f -iname "\$_W_file_name" -exec rm '{}' ';'
+    LANG=C find "${_W_dest_dir}" -maxdepth 1 \( -type f -o -type l \) -iname "\$_W_file_name" -exec rm -f '{}' ';'
 
     # FIXME: w_try() isn't available, need some better error handling:
     cp -f "\$_W_src_file" "${_W_dest_dir}/\$_W_file_name"
