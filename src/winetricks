@@ -8155,6 +8155,132 @@ load_dxvk2071()
     helper_dxvk "${file1}" "7.1" "1.3.204" "dxgi,d3d8,d3d9,d3d10core,d3d11"
 }
 
+w_metadata dxvk3000 dlls \
+    title="Vulkan-based D3D8/D3D9/D3D10/D3D11 implementation for Linux / Wine (3.0)" \
+    publisher="Philip Rebohle" \
+    year="2026" \
+    media="download" \
+    file1="dxvk-3.0.tar.gz" \
+    installed_file1="${W_SYSTEM32_DLLS_WIN}/d3d8.dll" \
+    installed_file2="${W_SYSTEM32_DLLS_WIN}/d3d9.dll" \
+    installed_file3="${W_SYSTEM32_DLLS_WIN}/d3d10core.dll" \
+    installed_file4="${W_SYSTEM32_DLLS_WIN}/d3d11.dll" \
+    installed_file5="${W_SYSTEM32_DLLS_WIN}/dxgi.dll"
+
+load_dxvk3000()
+{
+    w_download "https://github.com/doitsujin/dxvk/releases/download/v3.0/dxvk-3.0.tar.gz" 7dd3243fe1b260a0e9b0b9e49d672ae32e3398bee18c97e7e8569d0ef0eca92d
+    helper_dxvk "${file1}" "10.1" "1.4.303" "dxgi,d3d8,d3d9,d3d10core,d3d11"
+}
+
+w_metadata dxvk3001 dlls \
+    title="Vulkan-based D3D8/D3D9/D3D10/D3D11 implementation for Linux / Wine (3.0.1)" \
+    publisher="Philip Rebohle" \
+    year="2026" \
+    media="download" \
+    file1="dxvk-3.0.1.tar.gz" \
+    installed_file1="${W_SYSTEM32_DLLS_WIN}/d3d8.dll" \
+    installed_file2="${W_SYSTEM32_DLLS_WIN}/d3d9.dll" \
+    installed_file3="${W_SYSTEM32_DLLS_WIN}/d3d10core.dll" \
+    installed_file4="${W_SYSTEM32_DLLS_WIN}/d3d11.dll" \
+    installed_file5="${W_SYSTEM32_DLLS_WIN}/dxgi.dll"
+
+load_dxvk3001()
+{
+    w_download "https://github.com/doitsujin/dxvk/releases/download/v3.0.1/dxvk-3.0.1.tar.gz" bebb6284db590535b7b005c102ebf6850c98842cff0fded9aacb74babae14c49
+    helper_dxvk "${file1}" "10.1" "1.4.303" "dxgi,d3d8,d3d9,d3d10core,d3d11"
+}
+
+w_metadata dxvk3002 dlls \
+    title="Vulkan-based D3D8/D3D9/D3D10/D3D11 implementation for Linux / Wine (3.0.2)" \
+    publisher="Philip Rebohle" \
+    year="2026" \
+    media="download" \
+    file1="dxvk-3.0.2.tar.gz" \
+    installed_file1="${W_SYSTEM32_DLLS_WIN}/d3d8.dll" \
+    installed_file2="${W_SYSTEM32_DLLS_WIN}/d3d9.dll" \
+    installed_file3="${W_SYSTEM32_DLLS_WIN}/d3d10core.dll" \
+    installed_file4="${W_SYSTEM32_DLLS_WIN}/d3d11.dll" \
+    installed_file5="${W_SYSTEM32_DLLS_WIN}/dxgi.dll"
+
+load_dxvk3002()
+{
+    w_download "https://github.com/doitsujin/dxvk/releases/download/v3.0.2/dxvk-3.0.2.tar.gz" 9c538924110a7cdef871ca36dee218c0774124374ffdeb38af4b76be55bdf7c2
+    helper_dxvk "${file1}" "10.1" "1.4.303" "dxgi,d3d8,d3d9,d3d10core,d3d11"
+}
+
+w_metadata dxvk3100 dlls \
+    title="Vulkan-based D3D8/D3D9/D3D10/D3D11 implementation for Linux / Wine (3.1)" \
+    publisher="Philip Rebohle" \
+    year="2026" \
+    media="download" \
+    file1="dxvk-3.1.tar.gz" \
+    installed_file1="${W_SYSTEM32_DLLS_WIN}/d3d8.dll" \
+    installed_file2="${W_SYSTEM32_DLLS_WIN}/d3d9.dll" \
+    installed_file3="${W_SYSTEM32_DLLS_WIN}/d3d10core.dll" \
+    installed_file4="${W_SYSTEM32_DLLS_WIN}/d3d11.dll" \
+    installed_file5="${W_SYSTEM32_DLLS_WIN}/dxgi.dll"
+
+load_dxvk3100()
+{
+    w_download "https://github.com/doitsujin/dxvk/releases/download/v3.1/dxvk-3.1.tar.gz" 30f9cc326874be344285582275446968cfa4c069db31ce56df312d6644179154
+    helper_dxvk "${file1}" "10.1" "1.4.303" "dxgi,d3d8,d3d9,d3d10core,d3d11"
+}
+
+w_metadata dxvk3101 dlls \
+    title="Vulkan-based D3D8/D3D9/D3D10/D3D11 implementation for Linux / Wine (3.1.1)" \
+    publisher="Philip Rebohle" \
+    year="2026" \
+    media="download" \
+    file1="dxvk-3.1.1.tar.gz" \
+    installed_file1="${W_SYSTEM32_DLLS_WIN}/d3d8.dll" \
+    installed_file2="${W_SYSTEM32_DLLS_WIN}/d3d9.dll" \
+    installed_file3="${W_SYSTEM32_DLLS_WIN}/d3d10core.dll" \
+    installed_file4="${W_SYSTEM32_DLLS_WIN}/d3d11.dll" \
+    installed_file5="${W_SYSTEM32_DLLS_WIN}/dxgi.dll"
+
+load_dxvk3101()
+{
+    w_download "https://github.com/doitsujin/dxvk/releases/download/v3.1.1/dxvk-3.1.1.tar.gz" 40565b4a724aadc4433fa4e010b4b23916d9b1f1baeee64e17186db94f54e608
+    helper_dxvk "${file1}" "10.1" "1.4.303" "dxgi,d3d8,d3d9,d3d10core,d3d11"
+}
+
+w_metadata dxvk3200 dlls \
+    title="Vulkan-based D3D8/D3D9/D3D10/D3D11 implementation for Linux / Wine (3.2)" \
+    publisher="Philip Rebohle" \
+    year="2026" \
+    media="download" \
+    file1="dxvk-3.2.tar.gz" \
+    installed_file1="${W_SYSTEM32_DLLS_WIN}/d3d8.dll" \
+    installed_file2="${W_SYSTEM32_DLLS_WIN}/d3d9.dll" \
+    installed_file3="${W_SYSTEM32_DLLS_WIN}/d3d10core.dll" \
+    installed_file4="${W_SYSTEM32_DLLS_WIN}/d3d11.dll" \
+    installed_file5="${W_SYSTEM32_DLLS_WIN}/dxgi.dll"
+
+load_dxvk3200()
+{
+    w_download "https://github.com/doitsujin/dxvk/releases/download/v3.2/dxvk-3.2.tar.gz" 17449ed21602377971289eb2984750699825ac1bac3bbfa2426b2bba0f355692
+    helper_dxvk "${file1}" "10.1" "1.4.303" "dxgi,d3d8,d3d9,d3d10core,d3d11"
+}
+
+w_metadata dxvk3201 dlls \
+    title="Vulkan-based D3D8/D3D9/D3D10/D3D11 implementation for Linux / Wine (3.2.1)" \
+    publisher="Philip Rebohle" \
+    year="2026" \
+    media="download" \
+    file1="dxvk-3.2.1.tar.gz" \
+    installed_file1="${W_SYSTEM32_DLLS_WIN}/d3d8.dll" \
+    installed_file2="${W_SYSTEM32_DLLS_WIN}/d3d9.dll" \
+    installed_file3="${W_SYSTEM32_DLLS_WIN}/d3d10core.dll" \
+    installed_file4="${W_SYSTEM32_DLLS_WIN}/d3d11.dll" \
+    installed_file5="${W_SYSTEM32_DLLS_WIN}/dxgi.dll"
+
+load_dxvk3201()
+{
+    w_download "https://github.com/doitsujin/dxvk/releases/download/v3.2.1/dxvk-3.2.1.tar.gz" 18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c
+    helper_dxvk "${file1}" "10.1" "1.4.303" "dxgi,d3d8,d3d9,d3d10core,d3d11"
+}
+
 #----------------------------------------------------------------
 
 w_metadata dxvk dlls \
