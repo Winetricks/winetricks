@@ -1649,12 +1649,12 @@ w_download_to()
 
             # (Slightly fancy) aria2c support
             # See https://github.com/Winetricks/winetricks/issues/612
-            # --daemon=false --enable-rpc=false to ensure aria2c doesnt go into the background after starting
+            # --daemon=false --enable-rpc=false to ensure aria2c doesn't go into the background after starting
             #   and prevent any attempts to rebind on the RPC interface specified in someone's config.
             # --input-file='' if the user config has a input-file specified then aria2 will read it and
             #   attempt to download everything in that input file again.
             # --save-session='' if the user has specified save-session in their config, their session will be
-            #   ovewritten by the new aria2 process
+            #   overwritten by the new aria2 process
 
             # shellcheck disable=SC2086
             ${torify} aria2c \
@@ -5882,7 +5882,7 @@ load_cmd()
 #----------------------------------------------------------------
 
 w_metadata cnc_ddraw dlls \
-    title="Reimplentation of ddraw for CnC games" \
+    title="Reimplementation of ddraw for CnC games" \
     homepage="https://github.com/FunkyFr3sh/cnc-ddraw" \
     publisher="CnCNet" \
     year="2021" \
@@ -18999,7 +18999,7 @@ w_metadata autostart_winedbg=disabled settings \
 load_autostart_winedbg()
 {
     case "${arg}" in
-        # accidentally commited as enable/disable, so accept that, but prefer enabled/disabled
+        # accidentally committed as enable/disable, so accept that, but prefer enabled/disabled
         enable|enabled) _W_debugger_value="winedbg --auto %ld %ld";;
         disable|disabled) _W_debugger_value="false";;
         *) w_die "Unexpected argument '${arg}'. Should be enable/disable";;
@@ -19827,7 +19827,7 @@ load_winxp()
 # In GUI mode, allow a user to select an arbitrary executable and start it
 winetricks_misc_exe()
 {
-    _W_title="Select the exectuable to run"
+    _W_title="Select the executable to run"
     _W_filter="*.exe *.msi *.msu"
 
     case "${WINETRICKS_GUI}" in
