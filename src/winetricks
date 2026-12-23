@@ -670,7 +670,11 @@ w_package_broken_wow64() {
     _w_get_broken_messages
 
     if [ "${_W_wow64_style}" = "new" ]; then
-        w_warn "This package (${W_PACKAGE}) does not work on a new-style WoW64 prefix. See ${bug_link}. You must either use a 32-bit or old style WoW64 WINEPREFIX. Use --force to try anyway."
+        if [ -n "${bad_version}${good_version}" ] && ! w_wine_version_in "${bad_version},${good_version}"; then
+            return
+        fi
+
+        w_warn "This package (${W_PACKAGE}) does not work on a new-style WoW64 prefix. See ${bug_link}. You must either use a 32-bit or old style WoW64 WINEPREFIX${good_version:+, or upgrade to >=${good_version}}. Use --force to try anyway."
         _w_force_continue_check 32
     fi
 }
@@ -10970,7 +10974,7 @@ w_metadata icodecs dlls \
 
 load_icodecs()
 {
-    w_package_broken_wow64 "https://bugs.winehq.org/show_bug.cgi?id=54670"
+    w_package_broken_wow64 "https://bugs.winehq.org/show_bug.cgi?id=54670" 8.0 10.16
 
     # Note: this codec is insecure, see
     # https://support.microsoft.com/kb/954157
